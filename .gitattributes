@@ -1,0 +1,7 @@
+* text=auto
+*.cs  text
+*.ps1 text
+*.md  text
+*.png binary
+*.ico binary
+*.exe binary

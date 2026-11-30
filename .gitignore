@@ -1,0 +1,9 @@
+# Build output: the exe is published under Releases, not kept in the repository.
+*.exe
+*.pdb
+
+# Windows and editor leftovers
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
